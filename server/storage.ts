@@ -233,7 +233,11 @@ export class MemStorage implements IStorage {
 
   async createCategory(insertCategory: InsertCategory): Promise<Category> {
     const id = randomUUID();
-    const category: Category = { ...insertCategory, id };
+    const category: Category = { 
+      ...insertCategory, 
+      id,
+      description: insertCategory.description ?? null
+    };
     this.categories.set(id, category);
     return category;
   }
@@ -264,7 +268,18 @@ export class MemStorage implements IStorage {
 
   async createProduct(insertProduct: InsertProduct): Promise<Product> {
     const id = randomUUID();
-    const product: Product = { ...insertProduct, id };
+    const product: Product = { 
+      ...insertProduct, 
+      id,
+      description: insertProduct.description ?? null,
+      imageUrl: insertProduct.imageUrl ?? null,
+      categoryId: insertProduct.categoryId ?? null,
+      isNew: insertProduct.isNew ?? null,
+      isBestSeller: insertProduct.isBestSeller ?? null,
+      isFeatured: insertProduct.isFeatured ?? null,
+      inStock: insertProduct.inStock ?? null,
+      stockQuantity: insertProduct.stockQuantity ?? null
+    };
     this.products.set(id, product);
     return product;
   }
@@ -279,7 +294,12 @@ export class MemStorage implements IStorage {
 
   async createResource(insertResource: InsertResource): Promise<Resource> {
     const id = randomUUID();
-    const resource: Resource = { ...insertResource, id };
+    const resource: Resource = { 
+      ...insertResource, 
+      id,
+      description: insertResource.description ?? null,
+      downloadUrl: insertResource.downloadUrl ?? null
+    };
     this.resources.set(id, resource);
     return resource;
   }
@@ -294,7 +314,11 @@ export class MemStorage implements IStorage {
 
   async createRetailSolution(insertSolution: InsertRetailSolution): Promise<RetailSolution> {
     const id = randomUUID();
-    const solution: RetailSolution = { ...insertSolution, id };
+    const solution: RetailSolution = { 
+      ...insertSolution, 
+      id,
+      description: insertSolution.description ?? null
+    };
     this.retailSolutions.set(id, solution);
     return solution;
   }
