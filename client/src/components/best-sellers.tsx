@@ -1,7 +1,7 @@
 import { useQuery } from "@tanstack/react-query";
-import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Skeleton } from "@/components/ui/skeleton";
+import { ArrowRight, Star } from "lucide-react";
 import { getProductImage } from "@/lib/productImages";
 import type { Product } from "@shared/schema";
 
@@ -12,25 +12,26 @@ export default function BestSellers() {
 
   if (isLoading) {
     return (
-      <section className="py-16 bg-white" data-testid="best-sellers-loading">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-12">
-            <Skeleton className="h-8 w-64 mx-auto mb-4" />
+      <section className="py-20 bg-gray-50" data-testid="best-sellers-loading">
+        <div className="max-w-7xl mx-auto px-6 lg:px-8">
+          <div className="text-center mb-16">
+            <Skeleton className="h-12 w-80 mx-auto mb-6" />
             <Skeleton className="h-6 w-96 mx-auto" />
           </div>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             {[...Array(4)].map((_, i) => (
-              <Card key={i} className="overflow-hidden">
-                <Skeleton className="w-full h-48" />
-                <CardContent className="p-4">
-                  <Skeleton className="h-6 w-3/4 mb-2" />
-                  <Skeleton className="h-4 w-full mb-3" />
+              <div key={i} className="bg-white rounded-2xl overflow-hidden shadow-lg">
+                <Skeleton className="w-full h-64" />
+                <div className="p-6">
+                  <Skeleton className="h-6 w-3/4 mb-3" />
+                  <Skeleton className="h-4 w-full mb-2" />
+                  <Skeleton className="h-4 w-2/3 mb-4" />
                   <div className="flex items-center justify-between">
-                    <Skeleton className="h-8 w-20" />
-                    <Skeleton className="h-10 w-24" />
+                    <Skeleton className="h-8 w-24" />
+                    <Skeleton className="h-10 w-28" />
                   </div>
-                </CardContent>
-              </Card>
+                </div>
+              </div>
             ))}
           </div>
         </div>
@@ -39,52 +40,80 @@ export default function BestSellers() {
   }
 
   return (
-    <section className="py-16 premium-section" data-testid="best-sellers">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-12">
-          <h2 className="text-3xl font-bold premium-text mb-4" data-testid="best-sellers-title">
-            Customer Favorites
+    <section className="py-20 bg-gray-50" data-testid="best-sellers">
+      <div className="max-w-7xl mx-auto px-6 lg:px-8">
+        <div className="text-center mb-16">
+          <h2 className="text-4xl lg:text-5xl font-bold text-gray-900 mb-6" data-testid="best-sellers-title">
+            Featured Products
           </h2>
-          <p className="text-muted-foreground text-lg" data-testid="best-sellers-description">
-            Our most trusted and popular medical equipment
+          <p className="text-xl text-gray-600 max-w-3xl mx-auto" data-testid="best-sellers-description">
+            Discover our most trusted medical equipment solutions, chosen by healthcare professionals 
+            for their exceptional quality and proven performance.
           </p>
         </div>
         
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-          {products?.map((product) => (
-            <Card 
-              key={product.id} 
-              className="luxury-card overflow-hidden"
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+          {products?.map((product, index) => (
+            <div
+              key={product.id}
+              className="group bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-2 border border-gray-100"
               data-testid={`product-card-${product.id}`}
             >
-              <img 
-                src={getProductImage(product.imageUrl || "")} 
-                alt={product.name} 
-                className="w-full h-48 object-cover"
-                data-testid={`product-image-${product.id}`}
-              />
-              <CardContent className="p-4">
-                <h3 className="font-semibold text-foreground mb-2" data-testid={`product-name-${product.id}`}>
+              {/* Product Image */}
+              <div className="relative overflow-hidden">
+                <img 
+                  src={getProductImage(product.imageUrl || "")} 
+                  alt={product.name} 
+                  className="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110"
+                  data-testid={`product-image-${product.id}`}
+                />
+                {/* Best Seller Badge */}
+                <div className="absolute top-4 left-4">
+                  <div className="bg-gradient-to-r from-yellow-400 to-orange-500 text-white px-3 py-1 rounded-full text-xs font-semibold flex items-center">
+                    <Star className="w-3 h-3 mr-1 fill-current" />
+                    Best Seller
+                  </div>
+                </div>
+                {/* Hover Overlay */}
+                <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+              </div>
+              
+              {/* Product Info */}
+              <div className="p-6">
+                <h3 className="text-lg font-bold text-gray-900 mb-3 group-hover:text-gray-800 transition-colors duration-300" data-testid={`product-name-${product.id}`}>
                   {product.name}
                 </h3>
-                <p className="text-muted-foreground text-sm mb-3" data-testid={`product-description-${product.id}`}>
+                <p className="text-gray-600 text-sm leading-relaxed mb-4 group-hover:text-gray-700 transition-colors duration-300" data-testid={`product-description-${product.id}`}>
                   {product.description}
                 </p>
+                
+                {/* Price and CTA */}
                 <div className="flex items-center justify-between">
-                  <span className="text-2xl font-bold text-primary" data-testid={`product-price-${product.id}`}>
-                    ${product.price}
-                  </span>
+                  <div>
+                    <span className="text-2xl font-bold text-gray-900" data-testid={`product-price-${product.id}`}>
+                      ${product.price}
+                    </span>
+                    <span className="text-sm text-gray-500 ml-1">starting</span>
+                  </div>
                   <Button 
-                    size="sm" 
-                    className="luxury-button text-sm px-4 py-2"
+                    className="group/btn bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white border-0 px-4 py-2 text-sm font-medium rounded-lg shadow-md hover:shadow-lg transition-all duration-300"
                     data-testid={`button-add-to-cart-${product.id}`}
                   >
-                    Add to Cart
+                    View Details
+                    <ArrowRight className="ml-1 h-4 w-4 transition-transform duration-300 group-hover/btn:translate-x-1" />
                   </Button>
                 </div>
-              </CardContent>
-            </Card>
+              </div>
+            </div>
           ))}
+        </div>
+        
+        {/* View All Products CTA */}
+        <div className="text-center mt-16">
+          <Button className="bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white border-0 px-8 py-4 text-lg font-semibold rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+            View All Products
+            <ArrowRight className="ml-2 h-5 w-5" />
+          </Button>
         </div>
       </div>
     </section>
