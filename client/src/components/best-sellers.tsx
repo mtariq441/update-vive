@@ -18,7 +18,7 @@ export default function BestSellers() {
             <Skeleton className="h-12 w-80 mx-auto mb-6" />
             <Skeleton className="h-6 w-96 mx-auto" />
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 md:gap-8">
             {[...Array(4)].map((_, i) => (
               <div key={i} className="bg-white rounded-2xl overflow-hidden shadow-lg">
                 <Skeleton className="w-full h-64" />
@@ -52,7 +52,7 @@ export default function BestSellers() {
           </p>
         </div>
         
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 md:gap-8">
           {products?.map((product, index) => (
             <div
               key={product.id}
