@@ -15,16 +15,16 @@ export default function HeroSection() {
           {/* Content */}
           <div className="space-y-8">
             {/* Badge */}
-            <div className="inline-flex items-center px-4 py-2 rounded-full bg-gradient-to-r from-blue-100 to-purple-100 border border-blue-200/50">
-              <CheckCircle className="w-4 h-4 text-blue-600 mr-2" />
-              <span className="text-sm font-medium text-blue-800 tracking-wide">Trusted by 10,000+ Healthcare Providers</span>
+            <div className="inline-flex items-center px-4 py-2 rounded-full bg-gradient-to-r from-teal-100 to-cyan-100 border border-teal-200/50">
+              <CheckCircle className="w-4 h-4 text-teal-600 mr-2" />
+              <span className="text-sm font-medium text-teal-800 tracking-wide">Trusted by 10,000+ Healthcare Providers</span>
             </div>
             
             {/* Main Headline */}
             <div className="space-y-6">
               <h1 className="text-5xl lg:text-7xl font-bold leading-[0.95] tracking-tight" data-testid="hero-headline">
                 <span className="text-gray-900">Transform</span>{" "}
-                <span className="bg-gradient-to-r from-blue-600 via-purple-600 to-blue-700 bg-clip-text text-transparent">
+                <span className="bg-gradient-to-r from-teal-500 via-cyan-600 to-teal-600 bg-clip-text text-transparent">
                   Healthcare
                 </span>
                 <br />
@@ -58,7 +58,7 @@ export default function HeroSection() {
             <div className="flex flex-col sm:flex-row gap-4 pt-4">
               <Button 
                 size="lg" 
-                className="group bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white border-0 px-8 py-4 text-lg font-semibold rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1"
+                className="group bg-gradient-to-r from-teal-500 to-cyan-600 hover:from-teal-600 hover:to-cyan-700 text-white border-0 px-8 py-4 text-lg font-semibold rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1"
                 data-testid="button-get-started"
               >
                 Get Started Free

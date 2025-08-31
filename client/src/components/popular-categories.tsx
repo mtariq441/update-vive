@@ -52,11 +52,11 @@ export default function PopularCategories() {
               data-testid={`category-card-${category.slug}`}
             >
               {/* Background Gradient on Hover */}
-              <div className="absolute inset-0 bg-gradient-to-br from-blue-50/50 to-purple-50/50 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+              <div className="absolute inset-0 bg-gradient-to-br from-teal-50/50 to-cyan-50/50 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
               
               {/* Icon */}
               <div className="relative z-10 mb-6">
-                <div className="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-gradient-to-br from-blue-500 to-purple-600 shadow-lg transform transition-transform duration-300 group-hover:scale-110 group-hover:rotate-3">
+                <div className="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-gradient-to-br from-teal-500 to-cyan-600 shadow-lg transform transition-transform duration-300 group-hover:scale-110 group-hover:rotate-3">
                   <i className={`${category.icon} text-2xl text-white`} data-testid={`category-icon-${category.slug}`}></i>
                 </div>
               </div>
@@ -71,14 +71,14 @@ export default function PopularCategories() {
                 </p>
                 
                 {/* Learn More Link */}
-                <div className="flex items-center text-blue-600 font-medium group-hover:text-blue-700 transition-colors duration-300">
+                <div className="flex items-center text-teal-600 font-medium group-hover:text-teal-700 transition-colors duration-300">
                   <span className="text-sm">Explore Products</span>
                   <ArrowRight className="ml-2 h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
                 </div>
               </div>
               
               {/* Hover Accent */}
-              <div className="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-blue-500 to-purple-600 rounded-b-2xl transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left"></div>
+              <div className="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-teal-500 to-cyan-600 rounded-b-2xl transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left"></div>
             </div>
           ))}
         </div>

@@ -96,7 +96,7 @@ export default function BestSellers() {
                     <span className="text-sm text-gray-500 ml-1">starting</span>
                   </div>
                   <Button 
-                    className="group/btn bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white border-0 px-4 py-2 text-sm font-medium rounded-lg shadow-md hover:shadow-lg transition-all duration-300"
+                    className="group/btn bg-gradient-to-r from-teal-500 to-cyan-600 hover:from-teal-600 hover:to-cyan-700 text-white border-0 px-4 py-2 text-sm font-medium rounded-lg shadow-md hover:shadow-lg transition-all duration-300"
                     data-testid={`button-add-to-cart-${product.id}`}
                   >
                     View Details
@@ -110,7 +110,7 @@ export default function BestSellers() {
         
         {/* View All Products CTA */}
         <div className="text-center mt-16">
-          <Button className="bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white border-0 px-8 py-4 text-lg font-semibold rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+          <Button className="bg-gradient-to-r from-teal-500 to-cyan-600 hover:from-teal-600 hover:to-cyan-700 text-white border-0 px-8 py-4 text-lg font-semibold rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
             View All Products
             <ArrowRight className="ml-2 h-5 w-5" />
           </Button>

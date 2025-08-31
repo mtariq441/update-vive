@@ -5,13 +5,13 @@ const differentiators = [
     icon: Shield,
     title: "Enterprise Security",
     description: "Bank-grade encryption and HIPAA-compliant infrastructure protecting your sensitive healthcare data.",
-    gradient: "from-blue-500 to-cyan-500"
+    gradient: "from-teal-500 to-cyan-600"
   },
   {
     icon: Clock,
     title: "24/7 Availability",
     description: "Round-the-clock support and 99.9% uptime guarantee ensuring your operations never stop.",
-    gradient: "from-purple-500 to-pink-500"
+    gradient: "from-teal-400 to-cyan-500"
   },
   {
     icon: Award,
@@ -23,19 +23,19 @@ const differentiators = [
     icon: Users,
     title: "Expert Team",
     description: "Dedicated healthcare specialists providing personalized consultation and guidance.",
-    gradient: "from-orange-500 to-red-500"
+    gradient: "from-teal-600 to-cyan-700"
   },
   {
     icon: Zap,
     title: "Fast Delivery",
     description: "Same-day shipping available with expedited logistics for urgent medical needs.",
-    gradient: "from-violet-500 to-purple-500"
+    gradient: "from-teal-300 to-cyan-400"
   },
   {
     icon: Headphones,
     title: "Premium Support",
     description: "White-glove customer service with dedicated account managers for enterprise clients.",
-    gradient: "from-rose-500 to-pink-500"
+    gradient: "from-teal-500 to-cyan-500"
   }
 ];
 

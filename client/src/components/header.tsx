@@ -40,23 +40,23 @@ export default function Header() {
           <nav className="hidden lg:flex items-center space-x-12" data-testid="desktop-navigation">
             <a href="#solutions" className="relative group text-gray-700 hover:text-gray-900 font-medium text-sm tracking-wide transition-all duration-300">
               Solutions
-              <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-to-r from-blue-600 to-purple-600 transition-all duration-300 group-hover:w-full"></span>
+              <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-to-r from-teal-500 to-cyan-600 transition-all duration-300 group-hover:w-full"></span>
             </a>
             <a href="#products" className="relative group text-gray-700 hover:text-gray-900 font-medium text-sm tracking-wide transition-all duration-300">
               Products
-              <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-to-r from-blue-600 to-purple-600 transition-all duration-300 group-hover:w-full"></span>
+              <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-to-r from-teal-500 to-cyan-600 transition-all duration-300 group-hover:w-full"></span>
             </a>
             <a href="#resources" className="relative group text-gray-700 hover:text-gray-900 font-medium text-sm tracking-wide transition-all duration-300">
               Resources
-              <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-to-r from-blue-600 to-purple-600 transition-all duration-300 group-hover:w-full"></span>
+              <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-to-r from-teal-500 to-cyan-600 transition-all duration-300 group-hover:w-full"></span>
             </a>
             <a href="#pricing" className="relative group text-gray-700 hover:text-gray-900 font-medium text-sm tracking-wide transition-all duration-300">
               Pricing
-              <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-to-r from-blue-600 to-purple-600 transition-all duration-300 group-hover:w-full"></span>
+              <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-to-r from-teal-500 to-cyan-600 transition-all duration-300 group-hover:w-full"></span>
             </a>
             <a href="#about" className="relative group text-gray-700 hover:text-gray-900 font-medium text-sm tracking-wide transition-all duration-300">
               About
-              <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-to-r from-blue-600 to-purple-600 transition-all duration-300 group-hover:w-full"></span>
+              <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-to-r from-teal-500 to-cyan-600 transition-all duration-300 group-hover:w-full"></span>
             </a>
           </nav>
           
@@ -69,7 +69,7 @@ export default function Header() {
               Sign In
             </Button>
             <Button 
-              className="group bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white border-0 px-6 py-3 rounded-full font-medium text-sm tracking-wide transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-0.5"
+              className="group bg-gradient-to-r from-teal-500 to-cyan-600 hover:from-teal-600 hover:to-cyan-700 text-white border-0 px-6 py-3 rounded-full font-medium text-sm tracking-wide transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-0.5"
             >
               Get Started
               <ArrowRight className="ml-2 h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
@@ -103,7 +103,7 @@ export default function Header() {
                     <Button variant="ghost" className="w-full justify-start text-gray-700 font-medium text-lg mb-4">
                       Sign In
                     </Button>
-                    <Button className="w-full bg-gradient-to-r from-blue-600 to-purple-600 text-white border-0 py-3 rounded-full font-medium">
+                    <Button className="w-full bg-gradient-to-r from-teal-500 to-cyan-600 text-white border-0 py-3 rounded-full font-medium">
                       Get Started
                     </Button>
                   </div>

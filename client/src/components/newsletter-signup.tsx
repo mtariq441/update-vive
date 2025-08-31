@@ -48,7 +48,7 @@ export default function NewsletterSignup() {
   };
 
   return (
-    <section className="py-20 bg-gradient-to-br from-blue-600 via-purple-600 to-blue-700 relative overflow-hidden">
+    <section className="py-20 bg-gradient-to-br from-teal-500 via-cyan-600 to-teal-600 relative overflow-hidden">
       {/* Background Elements */}
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_20%,rgba(255,255,255,0.1),transparent_50%),radial-gradient(circle_at_70%_80%,rgba(255,255,255,0.1),transparent_50%)]"></div>
       <div className="absolute top-1/4 left-1/4 w-72 h-72 bg-white/5 rounded-full blur-3xl"></div>
@@ -66,7 +66,7 @@ export default function NewsletterSignup() {
             <h2 className="text-4xl lg:text-5xl font-bold text-white mb-6">
               Stay Ahead in Healthcare Innovation
             </h2>
-            <p className="text-xl text-blue-100 mb-12 max-w-2xl mx-auto leading-relaxed">
+            <p className="text-xl text-teal-100 mb-12 max-w-2xl mx-auto leading-relaxed">
               Get exclusive insights, product updates, and industry trends delivered directly to your inbox. 
               Join 50,000+ healthcare professionals who trust our expertise.
             </p>

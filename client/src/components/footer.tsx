@@ -59,15 +59,15 @@ export default function Footer() {
               {/* Contact Info */}
               <div className="space-y-4">
                 <div className="flex items-center text-gray-300">
-                  <MapPin className="w-5 h-5 mr-3 text-blue-400" />
+                  <MapPin className="w-5 h-5 mr-3 text-teal-400" />
                   <span>123 Healthcare Blvd, Medical District, NY 10001</span>
                 </div>
                 <div className="flex items-center text-gray-300">
-                  <Phone className="w-5 h-5 mr-3 text-blue-400" />
+                  <Phone className="w-5 h-5 mr-3 text-teal-400" />
                   <span>1-800-VIVE-DME (1-800-848-3363)</span>
                 </div>
                 <div className="flex items-center text-gray-300">
-                  <Mail className="w-5 h-5 mr-3 text-blue-400" />
+                  <Mail className="w-5 h-5 mr-3 text-teal-400" />
                   <span>partners@vivehealth.com</span>
                 </div>
               </div>
@@ -125,21 +125,21 @@ export default function Footer() {
               <div className="flex items-center space-x-4 ml-8">
                 <a 
                   href="#linkedin" 
-                  className="text-gray-400 hover:text-blue-400 transition-colors duration-300"
+                  className="text-gray-400 hover:text-teal-400 transition-colors duration-300"
                   aria-label="LinkedIn"
                 >
                   <Linkedin className="w-5 h-5" />
                 </a>
                 <a 
                   href="#twitter" 
-                  className="text-gray-400 hover:text-blue-400 transition-colors duration-300"
+                  className="text-gray-400 hover:text-teal-400 transition-colors duration-300"
                   aria-label="Twitter"
                 >
                   <Twitter className="w-5 h-5" />
                 </a>
                 <a 
                   href="#facebook" 
-                  className="text-gray-400 hover:text-blue-400 transition-colors duration-300"
+                  className="text-gray-400 hover:text-teal-400 transition-colors duration-300"
                   aria-label="Facebook"
                 >
                   <Facebook className="w-5 h-5" />

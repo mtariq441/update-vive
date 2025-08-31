@@ -75,7 +75,7 @@ export default function PricingSection() {
               key={index}
               className={`relative rounded-3xl p-8 transition-all duration-500 transform hover:-translate-y-2 ${
                 tier.highlighted
-                  ? 'bg-gradient-to-br from-blue-600 to-purple-600 text-white shadow-2xl scale-105 lg:scale-110 border-0'
+                  ? 'bg-gradient-to-br from-teal-500 to-cyan-600 text-white shadow-2xl scale-105 lg:scale-110 border-0'
                   : 'bg-white text-gray-900 shadow-lg hover:shadow-2xl border border-gray-200'
               }`}
             >
@@ -94,7 +94,7 @@ export default function PricingSection() {
                 <h3 className={`text-2xl font-bold mb-2 ${tier.highlighted ? 'text-white' : 'text-gray-900'}`}>
                   {tier.name}
                 </h3>
-                <p className={`text-sm mb-6 ${tier.highlighted ? 'text-blue-100' : 'text-gray-600'}`}>
+                <p className={`text-sm mb-6 ${tier.highlighted ? 'text-teal-100' : 'text-gray-600'}`}>
                   {tier.description}
                 </p>
                 
@@ -102,13 +102,13 @@ export default function PricingSection() {
                 <div className="flex items-center justify-center mb-2">
                   {typeof tier.price === 'number' ? (
                     <>
-                      <span className={`text-sm font-medium ${tier.highlighted ? 'text-blue-100' : 'text-gray-600'}`}>
+                      <span className={`text-sm font-medium ${tier.highlighted ? 'text-teal-100' : 'text-gray-600'}`}>
                         $
                       </span>
                       <span className={`text-5xl font-bold ${tier.highlighted ? 'text-white' : 'text-gray-900'}`}>
                         {tier.price}
                       </span>
-                      <span className={`text-sm font-medium ml-1 ${tier.highlighted ? 'text-blue-100' : 'text-gray-600'}`}>
+                      <span className={`text-sm font-medium ml-1 ${tier.highlighted ? 'text-teal-100' : 'text-gray-600'}`}>
                         /{tier.period}
                       </span>
                     </>
@@ -125,9 +125,9 @@ export default function PricingSection() {
                 {tier.features.map((feature, featureIndex) => (
                   <li key={featureIndex} className="flex items-start">
                     <Check className={`w-5 h-5 mr-3 mt-0.5 flex-shrink-0 ${
-                      tier.highlighted ? 'text-blue-200' : 'text-green-500'
+                      tier.highlighted ? 'text-teal-200' : 'text-green-500'
                     }`} />
-                    <span className={`text-sm ${tier.highlighted ? 'text-blue-50' : 'text-gray-600'}`}>
+                    <span className={`text-sm ${tier.highlighted ? 'text-teal-50' : 'text-gray-600'}`}>
                       {feature}
                     </span>
                   </li>
@@ -138,8 +138,8 @@ export default function PricingSection() {
               <Button
                 className={`w-full py-4 text-lg font-semibold rounded-xl transition-all duration-300 group ${
                   tier.highlighted
-                    ? 'bg-white text-blue-600 hover:bg-gray-50 hover:text-blue-700 shadow-lg hover:shadow-xl'
-                    : 'bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white shadow-lg hover:shadow-xl transform hover:-translate-y-0.5'
+                    ? 'bg-white text-teal-600 hover:bg-gray-50 hover:text-teal-700 shadow-lg hover:shadow-xl'
+                    : 'bg-gradient-to-r from-teal-500 to-cyan-600 hover:from-teal-600 hover:to-cyan-700 text-white shadow-lg hover:shadow-xl transform hover:-translate-y-0.5'
                 }`}
               >
                 {tier.cta}
@@ -158,7 +158,7 @@ export default function PricingSection() {
             <Button variant="outline" className="px-8 py-3 text-lg border-2 border-gray-300 hover:border-gray-400">
               View Feature Comparison
             </Button>
-            <Button className="px-8 py-3 text-lg bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white">
+            <Button className="px-8 py-3 text-lg bg-gradient-to-r from-teal-500 to-cyan-600 hover:from-teal-600 hover:to-cyan-700 text-white">
               Schedule a Demo
             </Button>
           </div>
